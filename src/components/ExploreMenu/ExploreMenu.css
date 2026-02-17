@@ -1,0 +1,9 @@
+/* styles.css or inside index.css or App.css */
+.explore-menu-list::-webkit-scrollbar {
+  display: none;
+}
+
+.explore-menu-list {
+  -ms-overflow-style: none;  /* for IE and Edge */
+  scrollbar-width: none;     /* for Firefox */
+}
